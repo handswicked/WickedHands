@@ -10,8 +10,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        body: ['Inter', 'sans-serif'],
-        headline: ['Inter', 'sans-serif'],
+        body: ['"DM Sans"', 'sans-serif'],
+        headline: ['"DM Sans"', 'sans-serif'],
         code: ['monospace'],
       },
       colors: {
@@ -70,6 +70,11 @@ export default {
         lg: 'var(--radius)',
         md: 'calc(var(--radius) - 2px)',
         sm: 'calc(var(--radius) - 4px)',
+      },
+      boxShadow: {
+        'neumorphic-outset': '8px 8px 16px #1f1811, -8px -8px 16px #2d221b',
+        'neumorphic-inset': 'inset 8px 8px 16px #1f1811, inset -8px -8px 16px #2d221b',
+        'glow-accent': '0 0 20px 0px hsl(var(--accent) / 0.7)',
       },
       keyframes: {
         'accordion-down': {

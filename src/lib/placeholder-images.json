@@ -1,3 +1,100 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "about-me",
+      "description": "Portrait of the designer",
+      "imageUrl": "https://images.unsplash.com/photo-1646498263941-877307175fff?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxwb3J0cmFpdCUyMHBlcnNvbnxlbnwwfHx8fDE3NjQ1MTQ4ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "portrait person"
+    },
+    {
+      "id": "case-study-1",
+      "description": "Case study image 1",
+      "imageUrl": "https://images.unsplash.com/photo-1635444282667-029d62d679f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWNoJTIwZGVzaWdufGVufDB8fHx8MTc2NDUxODgxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech design"
+    },
+    {
+      "id": "case-study-2",
+      "description": "Case study image 2",
+      "imageUrl": "https://images.unsplash.com/photo-1601972602237-8c79241e468b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxtb2JpbGUlMjBhcHB8ZW58MHx8fHwxNzY0NTI3NDAwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mobile app"
+    },
+    {
+      "id": "case-study-3",
+      "description": "Case study image 3",
+      "imageUrl": "https://images.unsplash.com/photo-1702479744062-1880502275b1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx3ZWJzaXRlJTIwZGFzaGJvYXJkfGVufDB8fHx8MTc2NDU3NDcxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "website dashboard"
+    },
+    {
+      "id": "graphic-design-1",
+      "description": "Graphic design flyer",
+      "imageUrl": "https://images.unsplash.com/photo-1630734242335-1555e4a438a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmbHllciUyMGRlc2lnbnxlbnwwfHx8fDE3NjQ1NzQ3MTh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "flyer design"
+    },
+    {
+      "id": "graphic-design-2",
+      "description": "Graphic design poster",
+      "imageUrl": "https://images.unsplash.com/photo-1705399165614-37a91c72ed15?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwb3N0ZXIlMjBhcnR8ZW58MHx8fHwxNzY0NTc0NzE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "poster art"
+    },
+    {
+      "id": "graphic-design-3",
+      "description": "Graphic design branding",
+      "imageUrl": "https://images.unsplash.com/photo-1635870224035-9a2b50dfda09?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxicmFuZGluZyUyMG1vY2t8ZW58MHx8fHwxNzY0NTc0NzE4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "branding mock"
+    },
+    {
+      "id": "graphic-design-4",
+      "description": "Graphic design ad",
+      "imageUrl": "https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c29jaWFsJTIwbWVkaWF8ZW58MHx8fHwxNzY0NTU0MDY0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "social media"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Testimonial author 1",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cGVyc29uJTIwc21pbGluZ3xlbnwwfHx8fDE3NjQ1Njk4MzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person smiling"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Testimonial author 2",
+      "imageUrl": "https://images.unsplash.com/photo-1560250097-0b93528c311a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwcm9mZXNzaW9uYWwlMjBoZWFkc2hvdHxlbnwwfHx8fDE3NjQ1NjExNDV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "professional headshot"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Testimonial author 3",
+      "imageUrl": "https://images.unsplash.com/photo-1642345584279-9810f0b1359c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxwZXJzb24lMjBidXNpbmVzc3xlbnwwfHx8fDE3NjQ1MTExMzd8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person business"
+    },
+    {
+      "id": "client-1",
+      "description": "Client logo 1",
+      "imageUrl": "https://images.unsplash.com/photo-1760037028517-e5cc6e3ebd3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGxvZ298ZW58MHx8fHwxNzY0NTY1MTY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract logo"
+    },
+    {
+      "id": "client-2",
+      "description": "Client logo 2",
+      "imageUrl": "https://images.unsplash.com/photo-1556761175-b413da4baf72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0ZWNoJTIwY29tcGFueXxlbnwwfHx8fDE3NjQ1NDYzMzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "tech company"
+    },
+    {
+      "id": "client-3",
+      "description": "Client logo 3",
+      "imageUrl": "https://images.unsplash.com/photo-1612568401148-684c9166f16b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjcmVhdGl2ZSUyMGJyYW5kfGVufDB8fHx8MTc2NDU3NDcxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "creative brand"
+    },
+    {
+      "id": "client-4",
+      "description": "Client logo 4",
+      "imageUrl": "https://images.unsplash.com/photo-1590103514500-5abdbbd4bf79?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdGFydHVwJTIwbG9nb3xlbnwwfHx8fDE3NjQ1MjQ0MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "startup logo"
+    },
+    {
+      "id": "client-5",
+      "description": "Client logo 5",
+      "imageUrl": "https://images.unsplash.com/photo-1630853141912-56e04572079f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtaW5pbWFsaXN0JTIwbG9nb3xlbnwwfHx8fDE3NjQ1NDE0MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "minimalist logo"
+    }
+  ]
 }
