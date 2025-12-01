@@ -4,36 +4,36 @@
 
 @layer base {
   :root {
-    --background: 222 47% 11%; /* #111827 */
+    --background: 224 71% 14%; /* Deep Blue */
     --foreground: 210 40% 98%;
 
-    --card: 222 47% 11%;
+    --card: 224 71% 14%;
     --card-foreground: 210 40% 98%;
 
-    --popover: 222 47% 9%;
+    --popover: 224 71% 12%;
     --popover-foreground: 210 40% 98%;
 
-    --primary: 217 91% 60%; /* #3B82F6 */
-    --primary-foreground: 210 40% 98%;
+    --primary: 45 100% 60%; /* Golden */
+    --primary-foreground: 224 71% 10%;
 
-    --secondary: 222 47% 16%;
+    --secondary: 224 71% 18%;
     --secondary-foreground: 210 40% 98%;
 
-    --muted: 222 47% 16%;
+    --muted: 224 71% 18%;
     --muted-foreground: 215 20% 65%;
 
-    --accent: 217 91% 60%; /* Re-using primary for accent */
-    --accent-foreground: 210 40% 98%;
+    --accent: 45 100% 60%; 
+    --accent-foreground: 224 71% 10%;
 
     --destructive: 0 63% 40%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 222 47% 18%;
-    --input: 222 47% 16%;
-    --ring: 217 91% 60%;
+    --border: 224 71% 20%;
+    --input: 224 71% 18%;
+    --ring: 45 100% 60%;
 
     --radius: 0.8rem;
-    --chart-1: 12 76% 61%;
+    --chart-1: 45 100% 60%;
     --chart-2: 173 58% 39%;
     --chart-3: 197 37% 24%;
     --chart-4: 43 74% 66%;
@@ -42,33 +42,33 @@
 
   /* Keep dark class for any components that might rely on it, but it's not the primary mechanism */
   .dark {
-    --background: 222 47% 11%; /* #111827 */
+    --background: 224 71% 14%;
     --foreground: 210 40% 98%;
 
-    --card: 222 47% 11%;
+    --card: 224 71% 14%;
     --card-foreground: 210 40% 98%;
 
-    --popover: 222 47% 9%;
+    --popover: 224 71% 12%;
     --popover-foreground: 210 40% 98%;
 
-    --primary: 217 91% 60%; /* #3B82F6 */
-    --primary-foreground: 210 40% 98%;
+    --primary: 45 100% 60%;
+    --primary-foreground: 224 71% 10%;
 
-    --secondary: 222 47% 16%;
+    --secondary: 224 71% 18%;
     --secondary-foreground: 210 40% 98%;
 
-    --muted: 222 47% 16%;
+    --muted: 224 71% 18%;
     --muted-foreground: 215 20% 65%;
 
-    --accent: 217 91% 60%; /* Re-using primary for accent */
-    --accent-foreground: 210 40% 98%;
+    --accent: 45 100% 60%;
+    --accent-foreground: 224 71% 10%;
 
     --destructive: 0 63% 40%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 222 47% 18%;
-    --input: 222 47% 16%;
-    --ring: 217 91% 60%;
+    --border: 224 71% 20%;
+    --input: 224 71% 18%;
+    --ring: 45 100% 60%;
   }
 }
 
@@ -85,4 +85,23 @@
   ::selection {
     @apply bg-primary/80 text-primary-foreground;
   }
+}
+
+@layer components {
+    .horizontal-scroll-container {
+        @apply flex overflow-x-auto gap-8 pb-8;
+        scrollbar-width: none; /* For Firefox */
+    }
+    .horizontal-scroll-container::-webkit-scrollbar {
+        display: none; /* For Chrome, Safari, and Opera */
+    }
+    .hanger-item {
+        @apply relative flex flex-col items-center pt-16 flex-shrink-0;
+    }
+    .hanger-top {
+        @apply absolute top-8 w-px h-8 bg-border z-10;
+    }
+    .hanger-dot {
+        @apply absolute top-14 w-4 h-4 rounded-full bg-primary ring-4 ring-background shadow-md z-20;
+    }
 }

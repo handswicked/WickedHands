@@ -29,7 +29,7 @@ export function About() {
             </Card>
           </div>
           <div className="md:col-span-3">
-            <h2 className="text-4xl md:text-5xl font-bold tracking-tight bg-gradient-to-r from-primary to-blue-400 text-transparent bg-clip-text">About Me</h2>
+            <h2 className="text-4xl md:text-5xl font-bold tracking-tight bg-gradient-to-r from-primary to-amber-400 text-transparent bg-clip-text">About Me</h2>
             <p className="mt-6 text-lg text-foreground/80 leading-relaxed">
               I am a creative designer with a passion for building beautiful and functional digital products. My design philosophy is centered around empathy for the user, a meticulous attention to detail, and a commitment to solving complex problems with simple, elegant solutions. I believe that great design is not just about aesthetics, but about creating meaningful connections between people and technology.
             </p>

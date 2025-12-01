@@ -10,7 +10,7 @@ export function CaseStudies() {
     <section id="work" className="py-20 md:py-32">
       <div className="container mx-auto px-4">
         <div className="text-center">
-          <h2 className="text-4xl md:text-5xl font-bold tracking-tight bg-gradient-to-r from-primary to-blue-400 text-transparent bg-clip-text">Case Studies</h2>
+          <h2 className="text-4xl md:text-5xl font-bold tracking-tight bg-gradient-to-r from-primary to-amber-400 text-transparent bg-clip-text">Case Studies</h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-foreground/80">
             A selection of my UI/UX design work.
           </p>

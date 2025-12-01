@@ -4,22 +4,23 @@ import { Card } from "../ui/card";
 
 export function GraphicDesign() {
   return (
-    <section className="pb-20 md:pb-32 overflow-x-hidden">
+    <section className="pb-20 md:pb-32 overflow-hidden">
       <div className="container mx-auto px-4">
         <div className="text-center">
-          <h2 className="text-4xl md:text-5xl font-bold tracking-tight bg-gradient-to-r from-primary to-blue-400 text-transparent bg-clip-text">Graphic Design</h2>
+          <h2 className="text-4xl md:text-5xl font-bold tracking-tight bg-gradient-to-r from-primary to-amber-400 text-transparent bg-clip-text">Graphic Design</h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-foreground/80">
             Flyers, posters, branding, and social media assets.
           </p>
         </div>
 
         <div className="mt-20 relative">
-          <div className="absolute top-0 left-0 right-0 h-2 bg-border rounded-full" />
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-x-8 gap-y-16 pt-8">
+          <div className="absolute top-8 left-0 w-full h-px bg-border" />
+          <div className="horizontal-scroll-container">
+            <div className="w-16 flex-shrink-0"></div> {/* Spacer */}
             {graphicDesigns.map((design, index) => (
-              <div key={index} className="relative flex flex-col items-center group">
-                 <div className="absolute -top-6 w-1 h-8 bg-border z-10"></div>
-                 <div className="absolute -top-8 w-6 h-6 rounded-full bg-primary ring-4 ring-background shadow-md z-20"></div>
+              <div key={index} className="hanger-item w-80">
+                 <div className="hanger-top"></div>
+                 <div className="hanger-dot"></div>
                  <Card className="overflow-hidden shadow-neumorphic-outset group-hover:-translate-y-2 group-hover:shadow-glow-accent transition-all duration-300 w-full">
                     <Image
                       src={design.image.imageUrl}
@@ -32,6 +33,7 @@ export function GraphicDesign() {
                   </Card>
               </div>
             ))}
+            <div className="w-16 flex-shrink-0"></div> {/* Spacer */}
           </div>
         </div>
       </div>

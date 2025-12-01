@@ -13,7 +13,7 @@ export function Hero() {
       
       <div className="container mx-auto grid items-center gap-8 z-20">
         <div className="text-center">
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-transparent bg-clip-text bg-gradient-to-br from-primary from-30% to-blue-400">
+          <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-transparent bg-clip-text bg-gradient-to-br from-primary from-30% to-amber-400">
             Design with Wicked Hands
           </h1>
           <p className="mt-6 max-w-2xl mx-auto text-lg md:text-xl text-foreground/80">

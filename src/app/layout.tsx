@@ -29,7 +29,8 @@ export default function RootLayout({
       <body
         className={cn(
           'font-body antialiased bg-background text-foreground',
-          'min-h-screen flex flex-col'
+          'min-h-screen flex flex-col',
+          'bg-gradient-to-br from-background to-[#1a237e]'
         )}
       >
         <Header />
