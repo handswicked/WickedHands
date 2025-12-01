@@ -5,10 +5,10 @@ import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious
 
 export function Testimonials() {
   return (
-    <section className="py-20 md:py-32 bg-secondary/30">
+    <section className="py-20 md:py-32">
       <div className="container mx-auto px-4">
         <div className="text-center">
-          <h2 className="text-4xl md:text-5xl font-bold tracking-tight bg-gradient-to-r from-primary to-amber-400 text-transparent bg-clip-text">Trusted By</h2>
+          <h2 className="text-4xl md:text-5xl font-bold tracking-tight bg-gradient-to-r from-primary to-gray-400 text-transparent bg-clip-text">Trusted By</h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-foreground/80">
             Hear what my clients have to say about my work.
           </p>
@@ -25,14 +25,14 @@ export function Testimonials() {
             {testimonials.map((testimonial, index) => (
               <CarouselItem key={index}>
                 <div className="p-4">
-                  <Card className="shadow-neumorphic-inset p-8 bg-secondary/50 border-border/50">
+                  <Card className="shadow-strong-inset p-8 bg-secondary/50 border-border/50">
                     <CardContent className="p-0 flex flex-col items-center text-center">
                       <Image
                         src={testimonial.image.imageUrl}
                         alt={testimonial.author}
                         width={80}
                         height={80}
-                        className="rounded-full mb-4 shadow-neumorphic-outset"
+                        className="rounded-full mb-6 shadow-strong-outset"
                         data-ai-hint={testimonial.image.imageHint}
                       />
                       <blockquote className="text-lg italic text-foreground/90">
@@ -46,8 +46,8 @@ export function Testimonials() {
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious className="shadow-neumorphic-outset active:shadow-neumorphic-inset" />
-          <CarouselNext className="shadow-neumorphic-outset active:shadow-neumorphic-inset" />
+          <CarouselPrevious className="shadow-strong-outset active:shadow-strong-inset" />
+          <CarouselNext className="shadow-strong-outset active:shadow-strong-inset" />
         </Carousel>
 
         <div className="mt-24">

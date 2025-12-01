@@ -72,9 +72,9 @@ export default {
         sm: 'calc(var(--radius) - 4px)',
       },
       boxShadow: {
-        'neumorphic-outset': '8px 8px 16px hsl(var(--background) / 0.6), -8px -8px 16px hsl(var(--secondary) / 0.7)',
-        'neumorphic-inset': 'inset 8px 8px 16px hsl(var(--background) / 0.6), inset -8px -8px 16px hsl(var(--secondary) / 0.7)',
-        'glow-accent': '0 0 20px 0px hsl(var(--primary) / 0.7)',
+        'strong-outset': '10px 10px 20px hsl(var(--background) / 0.7), -10px -10px 20px hsl(var(--secondary) / 0.8)',
+        'strong-inset': 'inset 10px 10px 20px hsl(var(--background) / 0.7), inset -10px -10px 20px hsl(var(--secondary) / 0.8)',
+        'glow-primary': '0 0 24px 0px hsl(var(--primary) / 0.6)',
       },
       keyframes: {
         'accordion-down': {

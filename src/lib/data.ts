@@ -99,6 +99,10 @@ export const graphicDesigns = [
     title: 'Social Media Campaign',
     image: findImage('graphic-design-4'),
   },
+    {
+    title: 'Product Mockup',
+    image: findImage('graphic-design-1'),
+  },
 ];
 
 export const testimonials = [

@@ -13,8 +13,8 @@ export function About() {
       <div className="container mx-auto px-4">
         <div className="grid md:grid-cols-5 gap-12 items-center">
           <div className="md:col-span-2">
-            <Card className="rounded-full aspect-square p-4 shadow-neumorphic-outset">
-              <div className="rounded-full overflow-hidden aspect-square shadow-neumorphic-inset">
+            <Card className="rounded-full aspect-square p-6 shadow-strong-outset bg-transparent">
+              <div className="rounded-full overflow-hidden aspect-square shadow-strong-inset">
                 {aboutImage && (
                   <Image
                     src={aboutImage.imageUrl}
@@ -29,15 +29,15 @@ export function About() {
             </Card>
           </div>
           <div className="md:col-span-3">
-            <h2 className="text-4xl md:text-5xl font-bold tracking-tight bg-gradient-to-r from-primary to-amber-400 text-transparent bg-clip-text">About Me</h2>
+            <h2 className="text-4xl md:text-5xl font-bold tracking-tight bg-gradient-to-r from-primary to-gray-400 text-transparent bg-clip-text">About Me</h2>
             <p className="mt-6 text-lg text-foreground/80 leading-relaxed">
               I am a creative designer with a passion for building beautiful and functional digital products. My design philosophy is centered around empathy for the user, a meticulous attention to detail, and a commitment to solving complex problems with simple, elegant solutions. I believe that great design is not just about aesthetics, but about creating meaningful connections between people and technology.
             </p>
             <Separator className="my-8 bg-border/50" />
             <h3 className="text-2xl font-semibold text-primary">My Skills</h3>
-            <div className="mt-4 flex flex-wrap gap-3">
+            <div className="mt-4 flex flex-wrap gap-4">
               {skills.map(skill => (
-                <div key={skill} className="px-4 py-2 rounded-full bg-secondary shadow-neumorphic-outset text-sm font-medium">
+                <div key={skill} className="px-5 py-2 rounded-full bg-secondary shadow-strong-outset text-sm font-medium">
                   {skill}
                 </div>
               ))}

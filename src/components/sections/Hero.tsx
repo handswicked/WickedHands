@@ -7,31 +7,31 @@ import Image from "next/image";
 export function Hero() {
 
   return (
-    <section id="home" className="relative h-[90vh] min-h-[700px] flex items-center justify-center px-4 overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent z-10" />
-      <div className="absolute inset-0 bg-gradient-to-b from-background via-background/80 to-transparent z-10" />
+    <section id="home" className="relative h-screen min-h-[700px] flex items-center justify-center px-4 overflow-hidden">
+      <div className="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent z-10" />
+      <div className="absolute inset-0 bg-gradient-to-b from-background via-background/60 to-transparent z-10" />
       
       <div className="container mx-auto grid items-center gap-8 z-20">
         <div className="text-center">
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-transparent bg-clip-text bg-gradient-to-br from-primary from-30% to-amber-400">
+          <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-transparent bg-clip-text bg-gradient-to-br from-primary from-30% to-gray-400">
             Design with Wicked Hands
           </h1>
           <p className="mt-6 max-w-2xl mx-auto text-lg md:text-xl text-foreground/80">
             A passionate UI/UX and Graphic Designer crafting elegant, intuitive, and unforgettable digital experiences.
           </p>
           <div className="mt-10 flex gap-4 justify-center">
-            <Button asChild size="lg" className="text-lg px-8 py-6 rounded-full shadow-neumorphic-outset hover:shadow-glow-accent active:shadow-neumorphic-inset transition-all duration-300">
+            <Button asChild size="lg" className="text-lg px-8 py-6 rounded-full shadow-strong-outset hover:shadow-glow-primary active:shadow-strong-inset transition-all duration-300">
               <a href="#contact">Hire Me</a>
             </Button>
-            <Button asChild variant="outline" size="lg" className="text-lg px-8 py-6 rounded-full bg-transparent border-primary text-primary shadow-neumorphic-outset hover:shadow-glow-accent active:shadow-neumorphic-inset transition-all duration-300">
+            <Button asChild variant="outline" size="lg" className="text-lg px-8 py-6 rounded-full bg-transparent border-primary/50 text-primary shadow-strong-outset hover:shadow-glow-primary active:shadow-strong-inset transition-all duration-300">
               <a href="#work">View Work</a>
             </Button>
           </div>
         </div>
       </div>
         
-      <div className="absolute -bottom-20 -left-20 w-64 h-64 bg-primary/20 rounded-full filter blur-3xl opacity-50 animate-blob"></div>
-      <div className="absolute -top-20 -right-20 w-72 h-72 bg-primary/30 rounded-full filter blur-3xl opacity-50 animate-blob animation-delay-2000"></div>
+      <div className="absolute -bottom-20 -left-20 w-64 h-64 bg-primary/10 rounded-full filter blur-3xl opacity-50 animate-blob"></div>
+      <div className="absolute -top-20 -right-20 w-72 h-72 bg-primary/20 rounded-full filter blur-3xl opacity-50 animate-blob animation-delay-2000"></div>
     </section>
   );
 }

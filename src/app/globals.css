@@ -4,36 +4,36 @@
 
 @layer base {
   :root {
-    --background: 224 71% 14%; /* Deep Blue */
+    --background: 224 71% 10%; /* Deep Blue */
     --foreground: 210 40% 98%;
 
-    --card: 224 71% 14%;
+    --card: 222 84% 15%;
     --card-foreground: 210 40% 98%;
 
-    --popover: 224 71% 12%;
+    --popover: 224 71% 8%;
     --popover-foreground: 210 40% 98%;
 
-    --primary: 45 100% 60%; /* Golden */
+    --primary: 210 40% 98%; /* White */
     --primary-foreground: 224 71% 10%;
 
-    --secondary: 224 71% 18%;
+    --secondary: 224 71% 12%;
     --secondary-foreground: 210 40% 98%;
 
-    --muted: 224 71% 18%;
+    --muted: 224 71% 12%;
     --muted-foreground: 215 20% 65%;
 
-    --accent: 45 100% 60%; 
+    --accent: 210 40% 98%; 
     --accent-foreground: 224 71% 10%;
 
     --destructive: 0 63% 40%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 224 71% 20%;
-    --input: 224 71% 18%;
-    --ring: 45 100% 60%;
+    --border: 224 71% 15%;
+    --input: 224 71% 12%;
+    --ring: 210 40% 98%;
 
-    --radius: 0.8rem;
-    --chart-1: 45 100% 60%;
+    --radius: 1.2rem;
+    --chart-1: 210 40% 98%;
     --chart-2: 173 58% 39%;
     --chart-3: 197 37% 24%;
     --chart-4: 43 74% 66%;
@@ -42,33 +42,33 @@
 
   /* Keep dark class for any components that might rely on it, but it's not the primary mechanism */
   .dark {
-    --background: 224 71% 14%;
+    --background: 224 71% 10%;
     --foreground: 210 40% 98%;
 
-    --card: 224 71% 14%;
+    --card: 222 84% 15%;
     --card-foreground: 210 40% 98%;
 
-    --popover: 224 71% 12%;
+    --popover: 224 71% 8%;
     --popover-foreground: 210 40% 98%;
 
-    --primary: 45 100% 60%;
+    --primary: 210 40% 98%;
     --primary-foreground: 224 71% 10%;
 
-    --secondary: 224 71% 18%;
+    --secondary: 224 71% 12%;
     --secondary-foreground: 210 40% 98%;
 
-    --muted: 224 71% 18%;
+    --muted: 224 71% 12%;
     --muted-foreground: 215 20% 65%;
 
-    --accent: 45 100% 60%;
+    --accent: 210 40% 98%;
     --accent-foreground: 224 71% 10%;
 
     --destructive: 0 63% 40%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 224 71% 20%;
-    --input: 224 71% 18%;
-    --ring: 45 100% 60%;
+    --border: 224 71% 15%;
+    --input: 224 71% 12%;
+    --ring: 210 40% 98%;
   }
 }
 
@@ -85,23 +85,4 @@
   ::selection {
     @apply bg-primary/80 text-primary-foreground;
   }
-}
-
-@layer components {
-    .horizontal-scroll-container {
-        @apply flex overflow-x-auto gap-8 pb-8;
-        scrollbar-width: none; /* For Firefox */
-    }
-    .horizontal-scroll-container::-webkit-scrollbar {
-        display: none; /* For Chrome, Safari, and Opera */
-    }
-    .hanger-item {
-        @apply relative flex flex-col items-center pt-16 flex-shrink-0;
-    }
-    .hanger-top {
-        @apply absolute top-8 w-px h-8 bg-border z-10;
-    }
-    .hanger-dot {
-        @apply absolute top-14 w-4 h-4 rounded-full bg-primary ring-4 ring-background shadow-md z-20;
-    }
 }
