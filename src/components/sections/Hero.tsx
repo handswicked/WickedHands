@@ -15,20 +15,20 @@ export function Hero() {
       
       <div className="container mx-auto grid md:grid-cols-2 items-center gap-8 z-20">
         <div 
-          className="relative w-full max-w-md mx-auto md:mx-0 order-2 md:order-1 cursor-pointer"
+          className="relative w-full max-w-md h-96 mx-auto md:mx-0 order-2 md:order-1 cursor-pointer flex items-end justify-center overflow-hidden"
           onClick={() => setZoomed(!zoomed)}
         >
-          <div className="relative group">
-            <div className="absolute -inset-1 bg-gradient-to-r from-amber-500 to-yellow-300 rounded-full blur-xl opacity-30 group-hover:opacity-50 transition duration-1000 animate-pulse"></div>
-            <div className="absolute -inset-2 bg-gradient-to-r from-primary to-accent rounded-full blur-2xl opacity-20 group-hover:opacity-40 transition duration-1000 animate-pulse delay-200"></div>
+          <div className="relative group w-[400px] h-[600px]">
+            <div className="absolute inset-x-0 bottom-0 h-2/3 bg-gradient-to-r from-amber-500 to-yellow-300 rounded-full blur-3xl opacity-30 group-hover:opacity-50 transition duration-1000 animate-pulse"></div>
+            <div className="absolute inset-x-5 bottom-5 h-2/3 bg-gradient-to-r from-primary to-accent rounded-full blur-3xl opacity-20 group-hover:opacity-40 transition duration-1000 animate-pulse delay-200"></div>
             <Image
               src="https://res.cloudinary.com/dgllf39gx/image/upload/v1764575974/slazzer-preview-heo7q_fevjja.png"
               alt="Designer"
-              width={500}
-              height={500}
+              width={400}
+              height={600}
               className={cn(
-                "relative transition-transform duration-300 ease-in-out",
-                zoomed ? "scale-125" : "scale-100"
+                "absolute bottom-0 left-1/2 -translate-x-1/2 object-contain transition-transform duration-300 ease-in-out",
+                zoomed ? "scale-110" : "scale-100"
               )}
               priority
             />
