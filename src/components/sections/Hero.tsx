@@ -11,23 +11,15 @@ export function Hero() {
       <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent z-10" />
       <div className="absolute inset-0 bg-gradient-to-b from-background via-background/80 to-transparent z-10" />
       
-      <div className="container mx-auto grid md:grid-cols-2 items-center gap-8 z-20">
-        <div className="relative h-[500px] md:h-[600px] -ml-20 md:-ml-32 mt-10 md:mt-0">
-          <Image 
-            src="https://res.cloudinary.com/dgllf39gx/image/upload/v1764577498/slazzer-preview-heo7q_bhspxa.webp"
-            alt="Designer Portrait"
-            fill
-            className="object-contain"
-          />
-        </div>
-        <div className="text-center md:text-left">
+      <div className="container mx-auto grid items-center gap-8 z-20">
+        <div className="text-center">
           <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-transparent bg-clip-text bg-gradient-to-br from-primary from-30% to-accent">
             Design with Wicked Hands
           </h1>
-          <p className="mt-6 max-w-2xl mx-auto md:mx-0 text-lg md:text-xl text-foreground/80">
+          <p className="mt-6 max-w-2xl mx-auto text-lg md:text-xl text-foreground/80">
             A passionate UI/UX and Graphic Designer crafting elegant, intuitive, and unforgettable digital experiences.
           </p>
-          <div className="mt-10 flex gap-4 justify-center md:justify-start">
+          <div className="mt-10 flex gap-4 justify-center">
             <Button asChild size="lg" className="text-lg px-8 py-6 rounded-full shadow-neumorphic-outset hover:shadow-glow-accent active:shadow-neumorphic-inset transition-all duration-300">
               <a href="#contact">Hire Me</a>
             </Button>
