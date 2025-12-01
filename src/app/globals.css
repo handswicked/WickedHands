@@ -4,33 +4,33 @@
 
 @layer base {
   :root {
-    --background: 27 28% 12%; /* #261D16 */
-    --foreground: 30 15% 88%;
+    --background: 222 47% 11%; /* #111827 */
+    --foreground: 210 40% 98%;
 
-    --card: 27 28% 12%;
-    --card-foreground: 30 15% 88%;
+    --card: 222 47% 11%;
+    --card-foreground: 210 40% 98%;
 
-    --popover: 27 28% 10%;
-    --popover-foreground: 30 15% 88%;
+    --popover: 222 47% 9%;
+    --popover-foreground: 210 40% 98%;
 
-    --primary: 28 31% 51%; /* #A67B5B */
-    --primary-foreground: 28 30% 10%;
+    --primary: 217 91% 60%; /* #3B82F6 */
+    --primary-foreground: 210 40% 98%;
 
-    --secondary: 27 25% 18%;
-    --secondary-foreground: 30 15% 88%;
+    --secondary: 222 47% 16%;
+    --secondary-foreground: 210 40% 98%;
 
-    --muted: 27 25% 18%;
-    --muted-foreground: 30 10% 60%;
+    --muted: 222 47% 16%;
+    --muted-foreground: 215 20% 65%;
 
-    --accent: 19 63% 47%; /* #C45A2E */
-    --accent-foreground: 19 60% 95%;
+    --accent: 217 91% 60%; /* Re-using primary for accent */
+    --accent-foreground: 210 40% 98%;
 
     --destructive: 0 63% 40%;
     --destructive-foreground: 0 0% 98%;
 
-    --border: 27 25% 22%;
-    --input: 27 25% 18%;
-    --ring: 19 63% 47%;
+    --border: 222 47% 18%;
+    --input: 222 47% 16%;
+    --ring: 217 91% 60%;
 
     --radius: 0.8rem;
     --chart-1: 12 76% 61%;
@@ -42,25 +42,33 @@
 
   /* Keep dark class for any components that might rely on it, but it's not the primary mechanism */
   .dark {
-    --background: 27 28% 12%;
-    --foreground: 30 15% 88%;
-    --card: 27 28% 12%;
-    --card-foreground: 30 15% 88%;
-    --popover: 27 28% 10%;
-    --popover-foreground: 30 15% 88%;
-    --primary: 28 31% 51%;
-    --primary-foreground: 28 30% 10%;
-    --secondary: 27 25% 18%;
-    --secondary-foreground: 30 15% 88%;
-    --muted: 27 25% 18%;
-    --muted-foreground: 30 10% 60%;
-    --accent: 19 63% 47%;
-    --accent-foreground: 19 60% 95%;
+    --background: 222 47% 11%; /* #111827 */
+    --foreground: 210 40% 98%;
+
+    --card: 222 47% 11%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222 47% 9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 217 91% 60%; /* #3B82F6 */
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 222 47% 16%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 222 47% 16%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 217 91% 60%; /* Re-using primary for accent */
+    --accent-foreground: 210 40% 98%;
+
     --destructive: 0 63% 40%;
     --destructive-foreground: 0 0% 98%;
-    --border: 27 25% 22%;
-    --input: 27 25% 18%;
-    --ring: 19 63% 47%;
+
+    --border: 222 47% 18%;
+    --input: 222 47% 16%;
+    --ring: 217 91% 60%;
   }
 }
 

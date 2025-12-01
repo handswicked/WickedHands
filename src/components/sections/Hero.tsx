@@ -13,7 +13,7 @@ export function Hero() {
       
       <div className="container mx-auto grid items-center gap-8 z-20">
         <div className="text-center">
-          <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-transparent bg-clip-text bg-gradient-to-br from-primary from-30% to-accent">
+          <h1 className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-transparent bg-clip-text bg-gradient-to-br from-primary from-30% to-blue-400">
             Design with Wicked Hands
           </h1>
           <p className="mt-6 max-w-2xl mx-auto text-lg md:text-xl text-foreground/80">
@@ -30,8 +30,8 @@ export function Hero() {
         </div>
       </div>
         
-      <div className="absolute -bottom-20 -left-20 w-64 h-64 bg-accent/20 rounded-full filter blur-3xl opacity-50 animate-blob"></div>
-      <div className="absolute -top-20 -right-20 w-72 h-72 bg-primary/20 rounded-full filter blur-3xl opacity-50 animate-blob animation-delay-2000"></div>
+      <div className="absolute -bottom-20 -left-20 w-64 h-64 bg-primary/20 rounded-full filter blur-3xl opacity-50 animate-blob"></div>
+      <div className="absolute -top-20 -right-20 w-72 h-72 bg-primary/30 rounded-full filter blur-3xl opacity-50 animate-blob animation-delay-2000"></div>
     </section>
   );
 }

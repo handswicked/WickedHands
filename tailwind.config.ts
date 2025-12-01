@@ -72,9 +72,9 @@ export default {
         sm: 'calc(var(--radius) - 4px)',
       },
       boxShadow: {
-        'neumorphic-outset': '8px 8px 16px #1f1811, -8px -8px 16px #2d221b',
-        'neumorphic-inset': 'inset 8px 8px 16px #1f1811, inset -8px -8px 16px #2d221b',
-        'glow-accent': '0 0 20px 0px hsl(var(--accent) / 0.7)',
+        'neumorphic-outset': '8px 8px 16px hsl(var(--background) / 0.6), -8px -8px 16px hsl(var(--secondary) / 0.7)',
+        'neumorphic-inset': 'inset 8px 8px 16px hsl(var(--background) / 0.6), inset -8px -8px 16px hsl(var(--secondary) / 0.7)',
+        'glow-accent': '0 0 20px 0px hsl(var(--primary) / 0.7)',
       },
       keyframes: {
         'accordion-down': {
@@ -109,4 +109,3 @@ export default {
   },
   plugins: [require('tailwindcss-animate')],
 } satisfies Config;
-    

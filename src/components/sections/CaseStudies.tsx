@@ -10,14 +10,14 @@ export function CaseStudies() {
     <section id="work" className="py-20 md:py-32">
       <div className="container mx-auto px-4">
         <div className="text-center">
-          <h2 className="text-4xl md:text-5xl font-bold tracking-tight bg-gradient-to-r from-primary to-accent text-transparent bg-clip-text">Case Studies</h2>
+          <h2 className="text-4xl md:text-5xl font-bold tracking-tight bg-gradient-to-r from-primary to-blue-400 text-transparent bg-clip-text">Case Studies</h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-foreground/80">
             A selection of my UI/UX design work.
           </p>
         </div>
         <div className="mt-16 grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {caseStudies.map((study) => (
-            <Card key={study.title} className="overflow-hidden shadow-neumorphic-outset group hover:shadow-glow-accent transition-all duration-300">
+            <Card key={study.title} className="overflow-hidden shadow-neumorphic-outset group hover:shadow-glow-accent transition-all duration-300 bg-secondary/30 border-border/50">
               <div className="overflow-hidden">
                 <Image
                   src={study.image.imageUrl}
@@ -38,7 +38,7 @@ export function CaseStudies() {
                 <p className="text-muted-foreground">{study.description}</p>
               </CardContent>
               <CardFooter>
-                <Button variant="link" className="text-accent p-0">
+                <Button variant="link" className="text-primary p-0">
                   Read Case Study <ArrowRight className="ml-2 h-4 w-4" />
                 </Button>
               </CardFooter>
