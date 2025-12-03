@@ -72,8 +72,10 @@ export default {
         sm: 'calc(var(--radius) - 4px)',
       },
       boxShadow: {
-        'strong-outset': '10px 10px 20px hsl(0 0% 90%), -10px -10px 20px hsl(0 0% 100%)',
-        'strong-inset': 'inset 10px 10px 20px hsl(0 0% 90%), inset -10px -10px 20px hsl(0 0% 100%)',
+        'strong-outset': '8px 8px 16px rgba(0,0,0,0.05), -8px -8px 16px rgba(255,255,255,0.8)',
+        'strong-inset': 'inset 8px 8px 16px rgba(0,0,0,0.05), inset -8px -8px 16px rgba(255,255,255,0.8)',
+        'strong-outset-heavy': '20px 20px 40px rgba(0,0,0,0.1), -20px -20px 40px rgba(255,255,255,0.9)',
+        'strong-inset-heavy': 'inset 20px 20px 40px rgba(0,0,0,0.1), inset -20px -20px 40px rgba(255,255,255,0.9)',
         'glow-primary': '0 0 24px 0px hsl(var(--primary) / 0.6)',
       },
       keyframes: {

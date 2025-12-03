@@ -2,6 +2,7 @@ import {
   Briefcase,
   Code,
   Figma,
+  FileText,
   Github,
   Home,
   Instagram,
@@ -29,7 +30,6 @@ const findImage = (id: string): ImagePlaceholder => {
     }
     return image;
 };
-
 
 export const navLinks = [
   { href: '#home', label: 'Home', icon: Home },
@@ -63,67 +63,69 @@ export const services = [
 
 export const caseStudies = [
   {
-    title: 'Project Alpha',
-    description: 'A complete redesign of a mobile banking app for a seamless user experience.',
+    title: 'E-commerce Platform Redesign',
+    description: 'A complete overhaul of a mobile banking app, focusing on a seamless user experience, enhanced security, and a modern visual identity.',
     image: findImage('case-study-1'),
-    tags: ['UI/UX', 'Mobile App'],
+    tags: ['UI/UX', 'Mobile App', 'Fintech'],
+    link: 'https://www.behance.net/gallery/183424727/E-commerce-App-UIUX',
   },
   {
-    title: 'Project Beta',
-    description: 'Web platform for a fintech startup, focusing on data visualization and clarity.',
+    title: 'Fintech Startup Web Platform',
+    description: 'Designed a comprehensive web platform for a fintech startup, focusing on clear data visualization, intuitive navigation, and robust user management dashboards.',
     image: findImage('case-study-2'),
-    tags: ['Web Design', 'Dashboard'],
-  },
-  {
-    title: 'Project Gamma',
-    description: 'Branding and marketing website for an eco-friendly consumer brand.',
-    image: findImage('case-study-3'),
-    tags: ['Branding', 'Website'],
+    tags: ['Web Design', 'Dashboard', 'Fintech'],
+    link: 'https://www.behance.net/gallery/183424727/E-commerce-App-UIUX',
   },
 ];
 
 export const graphicDesigns = [
   {
-    title: 'Music Fest',
+    title: 'Vibrant Music Fest Poster',
+    description: 'Created with Adobe Photoshop & Illustrator to capture the energetic and lively atmosphere of a summer music festival.',
     image: findImage('graphic-design-1'),
   },
   {
-    title: 'Art Exhibition',
+    title: 'Modern Art Exhibition Flyer',
+    description: 'A minimalist design using Figma, focusing on typography and whitespace to reflect the gallery\'s contemporary aesthetic.',
     image: findImage('graphic-design-2'),
   },
   {
-    title: 'Startup Branding',
+    title: 'Eco-Friendly Startup Branding',
+    description: 'Developed a full brand identity using Adobe suite, including logo, color palette, and packaging mockups for a sustainable product line.',
     image: findImage('graphic-design-3'),
   },
   {
-    title: 'Social Media Campaign',
+    title: 'Engaging Social Media Campaign',
+    description: 'Designed a series of eye-catching social media assets in Canva and Figma to boost engagement for a new product launch.',
     image: findImage('graphic-design-4'),
-  },
-    {
-    title: 'Product Mockup',
-    image: findImage('graphic-design-1'),
   },
 ];
 
 export const testimonials = [
   {
-    quote: "Working with them was a dream. The final product exceeded all our expectations. The attention to detail and creative vision is unparalleled.",
-    author: 'Jane Doe',
+    quote: "The final product was beyond my wildest dreams. Their creative genius and meticulous attention to detail resulted in a design that was not only beautiful but also incredibly intuitive. A true professional and a joy to collaborate with.",
+    author: 'Sarah Johnson',
     title: 'CEO, Tech Innovations',
     image: findImage('testimonial-1'),
   },
   {
-    quote: "An incredibly talented designer who truly understands brand identity. Our new branding has received so much positive feedback.",
-    author: 'John Smith',
+    quote: "Transformative is the only word to describe their work on our app's UI/UX. User engagement has skyrocketed by over 60%, and customer feedback has been overwhelmingly positive. They didn't just design an interface; they crafted an experience.",
+    author: 'Michael Chen',
+    title: 'Product Manager, Appify',
+    image: findImage('testimonial-3'),
+  },
+  {
+    quote: "An absolute master of brand identity. They took our vague ideas and molded them into a strong, compelling brand that perfectly tells our story. The new branding has been a game-changer for our market presence.",
+    author: 'David Lee',
     title: 'Marketing Director, Creative Co.',
     image: findImage('testimonial-2'),
   },
   {
-    quote: "The UI/UX work was transformative for our app. User engagement is up by 40%, and we owe a lot of that to their intuitive design.",
-    author: 'Emily White',
-    title: 'Product Manager, Appify',
-    image: findImage('testimonial-3'),
-  },
+    quote: "I was impressed by their ability to quickly grasp complex requirements and translate them into simple, elegant design solutions. The interactive prototypes they delivered were instrumental in getting stakeholder buy-in early on.",
+    author: "Jessica Williams",
+    title: "Founder, HealthTech Solutions",
+    image: findImage('testimonial-4'),
+  }
 ];
 
 export const clients = [
@@ -135,8 +137,5 @@ export const clients = [
 ];
 
 export const socialLinks = [
-  { href: '#', icon: Linkedin, name: 'LinkedIn' },
-  { href: '#', icon: Github, name: 'GitHub' },
-  { href: '#', icon: Twitter, name: 'Twitter' },
-  { href: '#', icon: Instagram, name: 'Instagram' },
+  { href: 'https://www.linkedin.com/in/ifeanyi-joseph-2aa597304?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app', icon: Linkedin, name: 'LinkedIn' },
 ];

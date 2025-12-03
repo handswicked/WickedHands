@@ -67,33 +67,39 @@
       "imageHint": "person business"
     },
     {
+      "id": "testimonial-4",
+      "description": "Testimonial author 4",
+      "imageUrl": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHx3b21hbiUyMGJ1c2luZXNzfGVufDB8fHx8MTc2NDc5OTMyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman business"
+    },
+    {
       "id": "client-1",
       "description": "Client logo 1",
-      "imageUrl": "https://images.unsplash.com/photo-1760037028517-e5cc6e3ebd3e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxhYnN0cmFjdCUyMGxvZ298ZW58MHx8fHwxNzY0NTY1MTY4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://res.cloudinary.com/dgllf39gx/image/upload/v1764797814/Gold_Minimalist_Crown_Illustration_Monogram_Logo-removebg-preview_xfh0bm.png",
       "imageHint": "abstract logo"
     },
     {
       "id": "client-2",
       "description": "Client logo 2",
-      "imageUrl": "https://images.unsplash.com/photo-1556761175-b413da4baf72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0ZWNoJTIwY29tcGFueXxlbnwwfHx8fDE3NjQ1NDYzMzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://res.cloudinary.com/dgllf39gx/image/upload/v1764797768/Gold_Minimalist_Crown_Illustration_Monogram_Logo__1_-removebg-preview_l3m1p1.png",
       "imageHint": "tech company"
     },
     {
       "id": "client-3",
       "description": "Client logo 3",
-      "imageUrl": "https://images.unsplash.com/photo-1612568401148-684c9166f16b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjcmVhdGl2ZSUyMGJyYW5kfGVufDB8fHx8MTc2NDU3NDcxOHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://res.cloudinary.com/dgllf39gx/image/upload/v1764797733/Gold_Minimalist_Crown_Illustration_Monogram_Logo__2_-removebg-preview_e5o4qf.png",
       "imageHint": "creative brand"
     },
     {
       "id": "client-4",
       "description": "Client logo 4",
-      "imageUrl": "https://images.unsplash.com/photo-1590103514500-5abdbbd4bf79?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdGFydHVwJTIwbG9nb3xlbnwwfHx8fDE3NjQ1MjQ0MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://res.cloudinary.com/dgllf39gx/image/upload/v1764797701/Gold_Minimalist_Crown_Illustration_Monogram_Logo__3_-removebg-preview_wzbyjo.png",
       "imageHint": "startup logo"
     },
     {
       "id": "client-5",
       "description": "Client logo 5",
-      "imageUrl": "https://images.unsplash.com/photo-1630853141912-56e04572079f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtaW5pbWFsaXN0JTIwbG9nb3xlbnwwfHx8fDE3NjQ1NDE0MzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://res.cloudinary.com/dgllf39gx/image/upload/v1764797676/Gold_Minimalist_Crown_Illustration_Monogram_Logo__4_-removebg-preview_lkkweq.png",
       "imageHint": "minimalist logo"
     }
   ]

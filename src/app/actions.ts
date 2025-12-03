@@ -4,7 +4,7 @@ import { z } from "zod";
 
 const contactSchema = z.object({
   name: z.string().min(2, "Name must be at least 2 characters."),
-  email: z.string().email("Please enter a valid email."),
+  email: z.string().email("Invalid email format. Please enter a valid email."),
   message: z.string().min(10, "Message must be at least 10 characters."),
 });
 
@@ -12,6 +12,7 @@ export type ContactFormState = {
   message: string;
   fields?: Record<string, string>;
   issues?: string[];
+  success?: boolean;
 };
 
 export async function submitContactForm(
@@ -27,24 +28,23 @@ export async function submitContactForm(
       fields[key] = formData[key].toString();
     }
     return {
-      message: "Invalid form data.",
+      message: "Invalid form data. Please check the fields and try again.",
       fields,
       issues: parsed.error.issues.map((issue) => issue.message),
+      success: false,
     };
   }
 
-  try {
-    // Here you would typically send an email or save to a database.
-    // For this example, we'll just log it to the console.
-    console.log("New contact form submission:");
-    console.log("Name:", parsed.data.name);
-    console.log("Email:", parsed.data.email);
-    console.log("Message:", parsed.data.message);
+  // This is a simulation. In a real app, you'd use a service like Resend or Nodemailer.
+  // For this example, we're simply creating a mailto link.
+  // The actual sending will happen on the client side after this action returns.
+  console.log("New contact form submission:");
+  console.log("Name:", parsed.data.name);
+  console.log("Email:", parsed.data.email);
+  console.log("Message:", parsed.data.message);
 
-    return { message: "Your message has been sent successfully!" };
-  } catch (error) {
-    return {
-      message: "An unexpected error occurred. Please try again.",
-    };
-  }
+  return {
+    message: "Thank you! Your message has been prepared.",
+    success: true,
+  };
 }

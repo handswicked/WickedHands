@@ -1,16 +1,17 @@
-import { clients, testimonials } from "@/lib/data";
+import { testimonials } from "@/lib/data";
 import Image from "next/image";
 import { Card, CardContent } from "../ui/card";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "../ui/carousel";
+import { Star } from "lucide-react";
 
 export function Testimonials() {
   return (
-    <section className="py-20 md:py-32">
+    <section className="py-20 md:py-32 bg-white/5">
       <div className="container mx-auto px-4">
         <div className="text-center">
-          <h2 className="text-4xl md:text-5xl font-bold tracking-tight bg-gradient-to-r from-blue-950 to-pink-500 text-transparent bg-clip-text">Trusted By</h2>
+          <h2 className="text-4xl md:text-5xl font-bold tracking-tight bg-gradient-to-r from-blue-950 to-pink-500 text-transparent bg-clip-text">What My Clients Say</h2>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-blue-950/80">
-            Hear what my clients have to say about my work.
+            Real feedback from amazing people I've had the pleasure to work with.
           </p>
         </div>
 
@@ -25,47 +26,37 @@ export function Testimonials() {
             {testimonials.map((testimonial, index) => (
               <CarouselItem key={index}>
                 <div className="p-4">
-                  <Card className="shadow-strong-inset p-8 bg-white/50 border-black/10">
+                  <Card className="shadow-strong-inset-heavy p-8 bg-white/50 backdrop-blur-xl border-none">
                     <CardContent className="p-0 flex flex-col items-center text-center">
-                      <Image
-                        src={testimonial.image.imageUrl}
-                        alt={testimonial.author}
-                        width={80}
-                        height={80}
-                        className="rounded-full mb-6 shadow-strong-outset"
-                        data-ai-hint={testimonial.image.imageHint}
-                      />
-                      <blockquote className="text-lg italic text-blue-950/90">
+                       <div className="flex text-yellow-400 gap-1 mb-4">
+                        {[...Array(5)].map((_, i) => <Star key={i} fill="currentColor" className="w-5 h-5" />)}
+                      </div>
+                      <blockquote className="text-lg italic text-blue-950/90 max-w-2xl">
                         "{testimonial.quote}"
                       </blockquote>
-                      <p className="mt-4 font-bold text-primary">{testimonial.author}</p>
-                      <p className="text-sm text-muted-foreground">{testimonial.title}</p>
+                       <div className="mt-6 flex items-center gap-4">
+                         <Image
+                            src={testimonial.image.imageUrl}
+                            alt={testimonial.author}
+                            width={60}
+                            height={60}
+                            className="rounded-full shadow-strong-outset-heavy"
+                            data-ai-hint={testimonial.image.imageHint}
+                          />
+                          <div>
+                             <p className="font-bold text-lg bg-gradient-to-r from-pink-500 to-orange-400 text-transparent bg-clip-text">{testimonial.author}</p>
+                            <p className="text-sm text-muted-foreground">{testimonial.title}</p>
+                          </div>
+                       </div>
                     </CardContent>
                   </Card>
                 </div>
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious className="shadow-strong-outset active:shadow-strong-inset text-blue-950" />
-          <CarouselNext className="shadow-strong-outset active:shadow-strong-inset text-blue-950" />
+          <CarouselPrevious className="shadow-strong-outset-heavy active:shadow-strong-inset text-blue-950 -left-4" />
+          <CarouselNext className="shadow-strong-outset-heavy active:shadow-strong-inset text-blue-950 -right-4" />
         </Carousel>
-
-        <div className="mt-24">
-            <div className="flex justify-center items-center gap-8 md:gap-12 flex-wrap">
-                {clients.map((client) => (
-                    <div key={client.id} className="grayscale hover:grayscale-0 opacity-60 hover:opacity-100 transition-all duration-300" title={client.description}>
-                        <Image 
-                            src={client.imageUrl}
-                            alt={client.description}
-                            width={120}
-                            height={60}
-                            className="object-contain"
-                            data-ai-hint={client.imageHint}
-                        />
-                    </div>
-                ))}
-            </div>
-        </div>
       </div>
     </section>
   );

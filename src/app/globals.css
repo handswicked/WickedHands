@@ -4,8 +4,8 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%; /* White */
-    --foreground: 224 71% 10%; /* Deep Blue */
+    --background: 0 0% 100%;
+    --foreground: 224 71% 10%;
 
     --card: 224 71% 10%;
     --card-foreground: 0 0% 100%;
@@ -13,7 +13,7 @@
     --popover: 224 71% 10%;
     --popover-foreground: 0 0% 100%;
 
-    --primary: 330 80% 60%; /* Pink */
+    --primary: 330 80% 60%;
     --primary-foreground: 0 0% 100%;
 
     --secondary: 220 50% 95%;
@@ -38,36 +38,6 @@
     --chart-3: 210 40% 98%;
     --chart-4: 43 74% 66%;
     --chart-5: 27 87% 67%;
-  }
-
-  .dark {
-    --background: 224 71% 10%; /* Deep Blue */
-    --foreground: 210 40% 98%;
-
-    --card: 222 84% 15%;
-    --card-foreground: 210 40% 98%;
-
-    --popover: 224 71% 8%;
-    --popover-foreground: 210 40% 98%;
-
-    --primary: 330 80% 70%; /* Pink */
-    --primary-foreground: 224 71% 10%;
-
-    --secondary: 224 71% 12%;
-    --secondary-foreground: 210 40% 98%;
-
-    --muted: 224 71% 12%;
-    --muted-foreground: 215 20% 65%;
-
-    --accent: 330 80% 20%;
-    --accent-foreground: 330 80% 90%;
-
-    --destructive: 0 63% 40%;
-    --destructive-foreground: 0 0% 98%;
-
-    --border: 224 71% 15%;
-    --input: 224 71% 12%;
-    --ring: 330 80% 70%;
   }
 }
 
