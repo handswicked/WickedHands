@@ -3,7 +3,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Download } from "lucide-react";
 
 export default function ResumePage() {
-  const resumeUrl = "/path/to/your/resume.pdf"; // IMPORTANT: Replace with the actual path to your PDF file in the /public folder
+  const resumeUrl = "https://jumpshare.com/s/0qjCGRt7FBvb3iPwiQVc"; 
 
   return (
     <div className="min-h-screen bg-gradient-to-br from-white to-pink-100 py-12 px-4 sm:px-6 lg:px-8">
@@ -14,7 +14,7 @@ export default function ResumePage() {
               My Resume
             </CardTitle>
             <Button asChild className="bg-blue-950 text-white shadow-strong-outset hover:shadow-glow-primary active:shadow-strong-inset transition-all duration-300">
-              <a href={resumeUrl} download="Ifeanyi-Joseph-Resume.pdf">
+              <a href={resumeUrl} download="Ifeanyi-Joseph-Resume.pdf" target="_blank" rel="noopener noreferrer">
                 <Download className="mr-2 h-4 w-4" />
                 Download PDF
               </a>
@@ -23,7 +23,7 @@ export default function ResumePage() {
           <CardContent className="p-0">
             <div className="aspect-[1/1.414] w-full"> {/* A4 paper aspect ratio */}
               <iframe
-                src={`${resumeUrl}#toolbar=0&navpanes=0&scrollbar=0`}
+                src={resumeUrl}
                 className="w-full h-full border-none"
                 title="Resume Preview"
               ></iframe>
