@@ -31,7 +31,7 @@ export function CaseStudies() {
             {caseStudies.map((study) => (
               <CarouselItem key={study.title} className="md:basis-1/2">
                 <div className="p-4 h-full">
-                  <Card className="bg-white/30 backdrop-blur-xl border-none shadow-strong-outset-heavy flex flex-col h-full">
+                  <Card className="bg-white/30 backdrop-blur-xl border-none shadow-strong-outset-heavy flex flex-col h-full hover:-translate-y-2 transition-transform duration-300">
                     <CardHeader>
                       <div className="flex justify-between items-start">
                         <div>
@@ -75,8 +75,8 @@ export function CaseStudies() {
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious className="shadow-strong-outset-heavy active:shadow-strong-inset text-blue-950 -left-4" />
-          <CarouselNext className="shadow-strong-outset-heavy active:shadow-strong-inset text-blue-950 -right-4" />
+          <CarouselPrevious className="shadow-strong-outset-heavy active:shadow-strong-inset text-blue-950 -left-4 transition-all duration-300 hover:shadow-glow-primary" />
+          <CarouselNext className="shadow-strong-outset-heavy active:shadow-strong-inset text-blue-950 -right-4 transition-all duration-300 hover:shadow-glow-primary" />
         </Carousel>
       </div>
     </section>

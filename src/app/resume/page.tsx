@@ -23,7 +23,7 @@ export default function ResumePage() {
           <CardContent className="p-0">
             <div className="aspect-[1/1.414] w-full"> {/* A4 paper aspect ratio */}
               <iframe
-                src={resumeUrl}
+                src={`${resumeUrl}?view=1`}
                 className="w-full h-full border-none"
                 title="Resume Preview"
               ></iframe>
@@ -31,7 +31,7 @@ export default function ResumePage() {
           </CardContent>
         </Card>
         <p className="text-center text-sm text-blue-950/70 mt-4">
-          Note: This is a preview. For the best experience, please download the PDF.
+          Note: This is a preview. For the best experience, please download the PDF. Some browsers may block the preview.
         </p>
       </div>
     </div>
