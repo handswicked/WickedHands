@@ -2,6 +2,7 @@
 
 import { Button } from "../ui/button";
 import Image from "next/image";
+import { Dialog, DialogContent, DialogTrigger } from "../ui/dialog";
 
 export function Hero() {
 
@@ -33,19 +34,31 @@ export function Hero() {
           </div>
         </div>
 
-         <div className="relative order-1 md:order-2 w-full h-full min-h-[300px] md:min-h-[500px]">
-          <div className="absolute inset-0 animate-pulse-slow">
-            <div className="absolute inset-0 bg-primary/20 rounded-full blur-3xl"></div>
-            <div className="absolute inset-8 bg-primary/10 rounded-full blur-3xl animation-delay-2000"></div>
-          </div>
-          <Image
-            src="https://res.cloudinary.com/dgllf39gx/image/upload/v1764790187/developpement-conception-web-concept-codage-rendu-3d_572774-370__1_-removebg-preview_kushfz.png"
-            alt="3D Web Development Concept"
-            fill
-            className="object-contain animate-float"
-            priority
-          />
-        </div>
+        <Dialog>
+          <DialogTrigger asChild>
+            <div className="relative order-1 md:order-2 w-full h-full min-h-[300px] md:min-h-[500px] cursor-pointer group">
+              <div className="absolute inset-0 animate-pulse-slow group-hover:animate-none">
+                <div className="absolute inset-0 bg-primary/20 rounded-full blur-3xl"></div>
+                <div className="absolute inset-8 bg-primary/10 rounded-full blur-3xl animation-delay-2000"></div>
+              </div>
+              <Image
+                src="https://res.cloudinary.com/dgllf39gx/image/upload/v1764790187/developpement-conception-web-concept-codage-rendu-3d_572774-370__1_-removebg-preview_kushfz.png"
+                alt="3D Web Development Concept"
+                fill
+                className="object-contain animate-float group-hover:scale-105 transition-transform duration-300"
+                priority
+              />
+            </div>
+          </DialogTrigger>
+          <DialogContent className="max-w-4xl w-full h-[80vh] bg-white/50 backdrop-blur-2xl p-4 border-none shadow-strong-outset-heavy">
+              <Image
+                src="https://res.cloudinary.com/dgllf39gx/image/upload/v1764790187/developpement-conception-web-concept-codage-rendu-3d_572774-370__1_-removebg-preview_kushfz.png"
+                alt="3D Web Development Concept"
+                fill
+                className="object-contain rounded-lg"
+              />
+          </DialogContent>
+        </Dialog>
       </div>
     </section>
   );

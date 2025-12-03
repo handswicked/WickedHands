@@ -7,6 +7,12 @@
       "imageHint": "portrait person"
     },
     {
+      "id": "about-me-floating",
+      "description": "Floating UI/UX design concept illustration",
+      "imageUrl": "https://res.cloudinary.com/dgllf39gx/image/upload/v1764795027/web-development-ui-ux-design-concept-illustration-landing-page-template-business-idea-background_1375-3971_imgupscaler.a_xhqfhf.png",
+      "imageHint": "ui-ux concept"
+    },
+    {
       "id": "case-study-1",
       "description": "Case study image 1",
       "imageUrl": "https://images.unsplash.com/photo-1635444282667-029d62d679f4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx0ZWNoJTIwZGVzaWdufGVufDB8fHx8MTc2NDUxODgxN3ww&ixlib=rb-4.1.0&q=80&w=1080",
