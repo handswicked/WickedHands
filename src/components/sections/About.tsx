@@ -25,7 +25,7 @@ export function About() {
                       src={aboutImage.imageUrl}
                       alt={aboutImage.description}
                       fill
-                      className="object-contain animate-float group-hover:scale-105 transition-transform duration-300"
+                      className="object-contain group-hover:scale-105 transition-transform duration-300"
                       data-ai-hint={aboutImage.imageHint}
                     />
                   </div>

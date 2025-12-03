@@ -45,7 +45,7 @@ export function Hero() {
                 src="https://res.cloudinary.com/dgllf39gx/image/upload/v1764790187/developpement-conception-web-concept-codage-rendu-3d_572774-370__1_-removebg-preview_kushfz.png"
                 alt="3D Web Development Concept"
                 fill
-                className="object-contain animate-float group-hover:scale-105 transition-transform duration-300"
+                className="object-contain group-hover:scale-105 transition-transform duration-300"
                 priority
               />
             </div>
