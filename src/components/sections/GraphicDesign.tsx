@@ -1,6 +1,7 @@
 import { graphicDesigns } from "@/lib/data";
 import Image from "next/image";
 import { Card, CardContent, CardHeader, CardTitle } from "../ui/card";
+import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "../ui/carousel";
 
 export function GraphicDesign() {
   return (
@@ -15,26 +16,37 @@ export function GraphicDesign() {
           </p>
         </div>
 
-        <div className="mt-16 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
-          {graphicDesigns.map((design, index) => (
-            <div key={index} className="group">
-              <Card className="overflow-hidden shadow-strong-outset-heavy bg-white/30 backdrop-blur-xl border-none group-hover:-translate-y-2 transition-transform duration-300">
-                <Image
-                  src={design.image.imageUrl}
-                  alt={design.image.description}
-                  width={500}
-                  height={700}
-                  className="object-cover w-full h-full aspect-[5/7] group-hover:scale-105 transition-transform duration-300"
-                  data-ai-hint={design.image.imageHint}
-                />
-              </Card>
-              <div className="mt-4 text-center">
-                <h3 className="text-xl font-bold text-blue-950">{design.title}</h3>
-                <p className="text-blue-950/80 mt-1 font-body">{design.description}</p>
-              </div>
-            </div>
-          ))}
-        </div>
+        <Carousel
+          opts={{
+            align: "start",
+          }}
+          className="w-full max-w-6xl mx-auto mt-16"
+        >
+          <CarouselContent>
+            {graphicDesigns.map((design, index) => (
+              <CarouselItem key={index} className="sm:basis-1/2 lg:basis-1/3">
+                <div className="p-4 group">
+                  <Card className="overflow-hidden shadow-strong-outset-heavy bg-white/30 backdrop-blur-xl border-none group-hover:-translate-y-2 transition-transform duration-300">
+                    <Image
+                      src={design.image.imageUrl}
+                      alt={design.image.description}
+                      width={500}
+                      height={700}
+                      className="object-cover w-full h-full aspect-[5/7] group-hover:scale-105 transition-transform duration-300"
+                      data-ai-hint={design.image.imageHint}
+                    />
+                  </Card>
+                  <div className="mt-4 text-center">
+                    <h3 className="text-xl font-bold text-blue-950">{design.title}</h3>
+                    <p className="text-blue-950/80 mt-1 font-body">{design.description}</p>
+                  </div>
+                </div>
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+          <CarouselPrevious className="shadow-strong-outset-heavy active:shadow-strong-inset text-blue-950 -left-4" />
+          <CarouselNext className="shadow-strong-outset-heavy active:shadow-strong-inset text-blue-950 -right-4" />
+        </Carousel>
       </div>
     </section>
   );
