@@ -1,9 +1,23 @@
+
+"use client";
+
 import { graphicDesigns } from "@/lib/data";
 import Image from "next/image";
-import { Card, CardContent, CardHeader, CardTitle } from "../ui/card";
+import { Card } from "../ui/card";
 import { Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious } from "../ui/carousel";
+import { Dialog, DialogContent, DialogTrigger } from "../ui/dialog";
+import { useState } from "react";
+import { X } from "lucide-react";
 
 export function GraphicDesign() {
+  const [selectedDesign, setSelectedDesign] = useState<typeof graphicDesigns[0] | null>(null);
+  const [isDialogOpen, setDialogOpen] = useState(false);
+
+  const handleDoubleClick = (design: typeof graphicDesigns[0]) => {
+    setSelectedDesign(design);
+    setDialogOpen(true);
+  };
+
   return (
     <section className="py-20 md:py-32 bg-white/5">
       <div className="container mx-auto px-4">
@@ -25,7 +39,10 @@ export function GraphicDesign() {
           <CarouselContent>
             {graphicDesigns.map((design, index) => (
               <CarouselItem key={index} className="sm:basis-1/2 lg:basis-1/3">
-                <div className="p-4 group">
+                <div 
+                  className="p-4 group cursor-pointer"
+                  onDoubleClick={() => handleDoubleClick(design)}
+                >
                   <Card className="overflow-hidden shadow-strong-outset-heavy bg-white/30 backdrop-blur-xl border-none group-hover:-translate-y-2 group-hover:shadow-glow-primary-edge transition-all duration-300">
                     <Image
                       src={design.image.imageUrl}
@@ -47,6 +64,25 @@ export function GraphicDesign() {
           <CarouselPrevious className="shadow-strong-outset-heavy active:shadow-strong-inset text-blue-950 -left-4 transition-all duration-300 hover:shadow-glow-primary" />
           <CarouselNext className="shadow-strong-outset-heavy active:shadow-strong-inset text-blue-950 -right-4 transition-all duration-300 hover:shadow-glow-primary" />
         </Carousel>
+
+        <Dialog open={isDialogOpen} onOpenChange={setDialogOpen}>
+            <DialogContent className="max-w-5xl w-full h-[90vh] bg-black/80 backdrop-blur-2xl p-4 border-none shadow-strong-outset-heavy flex items-center justify-center">
+              {selectedDesign && (
+                 <div className="relative w-full h-full">
+                    <Image
+                        src={selectedDesign.image.imageUrl}
+                        alt={selectedDesign.image.description}
+                        fill
+                        className="object-contain"
+                    />
+                    <button onClick={() => setDialogOpen(false)} className="absolute top-4 right-4 z-10 p-2 rounded-full bg-white/20 text-white hover:bg-white/40 transition-colors">
+                        <X className="h-6 w-6"/>
+                        <span className="sr-only">Close</span>
+                    </button>
+                 </div>
+              )}
+            </DialogContent>
+        </Dialog>
       </div>
     </section>
   );
