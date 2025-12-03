@@ -63,6 +63,13 @@ export const services = [
 
 export const caseStudies = [
   {
+    title: 'Genesis Wallet - Crypto Solution',
+    description: 'Engineered a secure and user-friendly non-custodial crypto wallet for both mobile and web platforms. The design prioritizes ease of use for beginners while offering advanced features for seasoned crypto enthusiasts, ensuring a seamless and secure asset management experience.',
+    image: findImage('case-study-3'),
+    tags: ['UI/UX', 'Crypto', 'Web App', 'Fintech'],
+    link: 'https://genesiswallet.netlify.app',
+  },
+  {
     title: 'E-commerce Platform Redesign',
     description: 'A complete overhaul of a mobile banking app, focusing on a seamless user experience, enhanced security, and a modern visual identity.',
     image: findImage('case-study-1'),
