@@ -36,7 +36,7 @@ export function MobileNav() {
 
   return (
     <div className="md:hidden fixed bottom-4 left-1/2 -translate-x-1/2 z-50">
-      <nav className="flex items-center gap-2 rounded-full p-2 bg-secondary/50 backdrop-blur-lg border border-white/10 shadow-strong-outset">
+      <nav className="flex items-center gap-2 rounded-full p-2 bg-white/50 backdrop-blur-lg border border-black/10 shadow-strong-outset">
         {navLinks.map((link) => {
           const isActive = activeSection === link.href.substring(1);
           return (
@@ -46,7 +46,7 @@ export function MobileNav() {
               aria-label={link.label}
               className={cn(
                 "h-12 w-12 flex items-center justify-center rounded-full transition-all duration-300",
-                isActive ? "bg-primary text-primary-foreground shadow-strong-inset" : "text-foreground/60 hover:bg-primary/20"
+                isActive ? "bg-primary text-primary-foreground shadow-strong-inset" : "text-blue-950/60 hover:bg-primary/20"
               )}
             >
               <link.icon className="h-6 w-6" />

@@ -17,7 +17,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark">
+    <html lang="en">
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
@@ -30,7 +30,7 @@ export default function RootLayout({
         className={cn(
           'font-body antialiased bg-background text-foreground',
           'min-h-screen flex flex-col',
-          'bg-gradient-to-br from-background to-blue-950'
+          'bg-gradient-to-br from-white to-pink-100'
         )}
       >
         <Header />

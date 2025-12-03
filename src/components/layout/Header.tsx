@@ -6,9 +6,9 @@ import { Button } from "../ui/button";
 
 export function Header() {
   return (
-    <header className="hidden md:flex items-center justify-between px-8 py-4 sticky top-0 z-50 bg-background/50 backdrop-blur-lg border-b border-white/10">
+    <header className="hidden md:flex items-center justify-between px-8 py-4 sticky top-0 z-50 bg-background/50 backdrop-blur-lg border-b border-black/10">
       <Logo />
-      <nav className="flex items-center gap-1 rounded-full p-1 bg-white/5 border border-white/10 shadow-lg">
+      <nav className="flex items-center gap-1 rounded-full p-1 bg-black/5 border border-black/10 shadow-lg">
         {navLinks.map((link) => (
           <Link
             key={link.href}
@@ -19,7 +19,7 @@ export function Header() {
           </Link>
         ))}
       </nav>
-      <Button asChild className="shadow-strong-outset hover:shadow-glow-primary active:shadow-strong-inset transition-all duration-300">
+      <Button asChild className="bg-blue-950 text-white shadow-strong-outset hover:shadow-glow-primary active:shadow-strong-inset transition-all duration-300">
         <a href="#contact">Hire Me</a>
       </Button>
     </header>

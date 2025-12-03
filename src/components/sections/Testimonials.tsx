@@ -8,8 +8,8 @@ export function Testimonials() {
     <section className="py-20 md:py-32">
       <div className="container mx-auto px-4">
         <div className="text-center">
-          <h2 className="text-4xl md:text-5xl font-bold tracking-tight bg-gradient-to-r from-primary to-gray-400 text-transparent bg-clip-text">Trusted By</h2>
-          <p className="mt-4 max-w-2xl mx-auto text-lg text-foreground/80">
+          <h2 className="text-4xl md:text-5xl font-bold tracking-tight bg-gradient-to-r from-blue-950 to-pink-500 text-transparent bg-clip-text">Trusted By</h2>
+          <p className="mt-4 max-w-2xl mx-auto text-lg text-blue-950/80">
             Hear what my clients have to say about my work.
           </p>
         </div>
@@ -25,7 +25,7 @@ export function Testimonials() {
             {testimonials.map((testimonial, index) => (
               <CarouselItem key={index}>
                 <div className="p-4">
-                  <Card className="shadow-strong-inset p-8 bg-secondary/50 border-border/50">
+                  <Card className="shadow-strong-inset p-8 bg-white/50 border-black/10">
                     <CardContent className="p-0 flex flex-col items-center text-center">
                       <Image
                         src={testimonial.image.imageUrl}
@@ -35,7 +35,7 @@ export function Testimonials() {
                         className="rounded-full mb-6 shadow-strong-outset"
                         data-ai-hint={testimonial.image.imageHint}
                       />
-                      <blockquote className="text-lg italic text-foreground/90">
+                      <blockquote className="text-lg italic text-blue-950/90">
                         "{testimonial.quote}"
                       </blockquote>
                       <p className="mt-4 font-bold text-primary">{testimonial.author}</p>
@@ -46,8 +46,8 @@ export function Testimonials() {
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious className="shadow-strong-outset active:shadow-strong-inset" />
-          <CarouselNext className="shadow-strong-outset active:shadow-strong-inset" />
+          <CarouselPrevious className="shadow-strong-outset active:shadow-strong-inset text-blue-950" />
+          <CarouselNext className="shadow-strong-outset active:shadow-strong-inset text-blue-950" />
         </Carousel>
 
         <div className="mt-24">
