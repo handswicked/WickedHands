@@ -72,11 +72,12 @@ export default {
         sm: 'calc(var(--radius) - 4px)',
       },
       boxShadow: {
-        'strong-outset': '8px 8px 16px rgba(0,0,0,0.05), -8px -8px 16px rgba(255,255,255,0.8)',
-        'strong-inset': 'inset 8px 8px 16px rgba(0,0,0,0.05), inset -8px -8px 16px rgba(255,255,255,0.8)',
-        'strong-outset-heavy': '20px 20px 40px rgba(0,0,0,0.1), -20px -20px 40px rgba(255,255,255,0.9)',
-        'strong-inset-heavy': 'inset 20px 20px 40px rgba(0,0,0,0.1), inset -20px -20px 40px rgba(255,255,255,0.9)',
-        'glow-primary': '0 0 24px 0px hsl(var(--primary) / 0.6)',
+        'strong-outset': '12px 12px 24px rgba(0,0,0,0.1), -12px -12px 24px rgba(255,255,255,0.9)',
+        'strong-inset': 'inset 12px 12px 24px rgba(0,0,0,0.1), inset -12px -12px 24px rgba(255,255,255,0.9)',
+        'strong-outset-heavy': '30px 30px 60px rgba(0,0,0,0.15), -30px -30px 60px rgba(255,255,255,1)',
+        'strong-inset-heavy': 'inset 30px 30px 60px rgba(0,0,0,0.15), inset -30px -30px 60px rgba(255,255,255,1)',
+        'glow-primary': '0 0 32px 4px hsl(var(--primary) / 0.7)',
+        'glow-primary-edge': '0 0 12px 0px hsl(var(--primary) / 0.8), inset 0 0 8px 0px hsl(var(--primary) / 0.4)',
       },
       keyframes: {
         'accordion-down': {

@@ -15,7 +15,7 @@ export function Services() {
           {services.map((service, index) => (
             <Card 
               key={index}
-              className="group text-center p-6 bg-white/30 backdrop-blur-xl border-none shadow-strong-outset-heavy hover:-translate-y-2 hover:shadow-glow-primary transition-all duration-300"
+              className="group text-center p-6 bg-white/30 backdrop-blur-xl border-none shadow-strong-outset-heavy hover:-translate-y-2 hover:shadow-glow-primary-edge transition-all duration-300"
             >
               <CardHeader className="items-center">
                 <div className="h-20 w-20 rounded-full flex items-center justify-center bg-gradient-to-br from-pink-100 to-white shadow-strong-inset-heavy">

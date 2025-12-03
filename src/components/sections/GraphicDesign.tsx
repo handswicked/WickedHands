@@ -26,7 +26,7 @@ export function GraphicDesign() {
             {graphicDesigns.map((design, index) => (
               <CarouselItem key={index} className="sm:basis-1/2 lg:basis-1/3">
                 <div className="p-4 group">
-                  <Card className="overflow-hidden shadow-strong-outset-heavy bg-white/30 backdrop-blur-xl border-none group-hover:-translate-y-2 transition-transform duration-300">
+                  <Card className="overflow-hidden shadow-strong-outset-heavy bg-white/30 backdrop-blur-xl border-none group-hover:-translate-y-2 group-hover:shadow-glow-primary-edge transition-all duration-300">
                     <Image
                       src={design.image.imageUrl}
                       alt={design.image.description}
@@ -44,8 +44,8 @@ export function GraphicDesign() {
               </CarouselItem>
             ))}
           </CarouselContent>
-          <CarouselPrevious className="shadow-strong-outset-heavy active:shadow-strong-inset text-blue-950 -left-4" />
-          <CarouselNext className="shadow-strong-outset-heavy active:shadow-strong-inset text-blue-950 -right-4" />
+          <CarouselPrevious className="shadow-strong-outset-heavy active:shadow-strong-inset text-blue-950 -left-4 transition-all duration-300 hover:shadow-glow-primary" />
+          <CarouselNext className="shadow-strong-outset-heavy active:shadow-strong-inset text-blue-950 -right-4 transition-all duration-300 hover:shadow-glow-primary" />
         </Carousel>
       </div>
     </section>
