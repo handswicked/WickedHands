@@ -5,7 +5,6 @@ import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import { Toaster } from '@/components/ui/toaster';
 import { MobileNav } from '@/components/layout/MobileNav';
-import Image from 'next/image';
 
 export const metadata: Metadata = {
   title: 'Wicked Hands | Designer Portfolio',
@@ -34,12 +33,6 @@ export default function RootLayout({
         )}
       >
         <div className="fixed inset-0 z-[-1]">
-          <Image
-            src="https://res.cloudinary.com/dgllf39gx/image/upload/v1764790187/developpement-conception-web-concept-codage-rendu-3d_572774-370__1_-removebg-preview_kushfz.png"
-            alt="3D Web Development Concept"
-            fill
-            className="object-cover opacity-20"
-          />
           <div className="absolute inset-0 bg-gradient-to-br from-white via-pink-100/50 to-background"></div>
         </div>
         <Header />

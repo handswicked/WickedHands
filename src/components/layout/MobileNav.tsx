@@ -36,7 +36,7 @@ export function MobileNav() {
 
   return (
     <div className="md:hidden fixed bottom-4 left-1/2 -translate-x-1/2 z-50">
-      <nav className="flex items-center gap-2 rounded-full p-2 bg-white/50 backdrop-blur-lg border border-black/10 shadow-strong-outset">
+      <nav className="flex items-center gap-2 rounded-full p-2 bg-white/50 backdrop-blur-lg border border-black/10 shadow-strong-outset nav-glow">
         {navLinks.map((link) => {
           const isActive = activeSection === link.href.substring(1);
           return (

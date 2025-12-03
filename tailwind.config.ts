@@ -101,11 +101,20 @@ export default {
           '50%': { transform: 'translate(0, 40px) scale(1)' },
           '75%': { transform: 'translate(-30px, -20px) scale(0.9)' },
         },
+        'pulse-slow': {
+          '50%': { opacity: '0.5' },
+        },
+        float: {
+          '0%, 100%': { transform: 'translateY(0px)' },
+          '50%': { transform: 'translateY(-20px)' },
+        }
       },
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
         blob: 'blob 8s infinite ease-in-out',
+        'pulse-slow': 'pulse-slow 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+        float: 'float 6s ease-in-out infinite',
       },
     },
   },
