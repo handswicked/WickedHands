@@ -65,6 +65,10 @@ export function GraphicDesign() {
           <CarouselNext className="shadow-strong-outset-heavy active:shadow-strong-inset text-blue-950 -right-4 transition-all duration-300 hover:shadow-glow-primary" />
         </Carousel>
 
+        <p className="mt-8 text-center text-sm text-blue-950/70 animate-pulse">
+          Double-click any design to get a closer look.
+        </p>
+
         <Dialog open={isDialogOpen} onOpenChange={setDialogOpen}>
             <DialogContent className="max-w-5xl w-full h-[90vh] bg-black/80 backdrop-blur-2xl p-4 border-none shadow-strong-outset-heavy flex items-center justify-center">
               {selectedDesign && (
