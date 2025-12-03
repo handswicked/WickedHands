@@ -1,9 +1,54 @@
+
+"use client";
+
 import { services } from "@/lib/data";
 import { Card, CardContent, CardHeader, CardTitle } from "../ui/card";
+import { useEffect, useRef, useState } from "react";
+import { cn } from "@/lib/utils";
 
 export function Services() {
+  const [glowingIndex, setGlowingIndex] = useState(0);
+  const sectionRef = useRef<HTMLDivElement>(null);
+  const intervalRef = useRef<NodeJS.Timeout | null>(null);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          if (intervalRef.current) clearInterval(intervalRef.current);
+          intervalRef.current = setInterval(() => {
+            setGlowingIndex((prevIndex) => (prevIndex + 1) % services.length);
+          }, 2000);
+        } else {
+          if (intervalRef.current) {
+            clearInterval(intervalRef.current);
+            intervalRef.current = null;
+          }
+          setGlowingIndex(0); // Reset when out of view
+        }
+      },
+      {
+        threshold: 0.1, // Trigger when 10% of the section is visible
+      }
+    );
+
+    const currentSectionRef = sectionRef.current;
+    if (currentSectionRef) {
+      observer.observe(currentSectionRef);
+    }
+
+    return () => {
+      if (currentSectionRef) {
+        observer.unobserve(currentSectionRef);
+      }
+      if (intervalRef.current) {
+        clearInterval(intervalRef.current);
+      }
+    };
+  }, []);
+
   return (
-    <section id="services" className="py-20 md:py-32">
+    <section id="services" className="py-20 md:py-32" ref={sectionRef}>
       <div className="container mx-auto px-4">
         <div className="text-center">
           <h2 className="text-4xl md:text-5xl font-bold tracking-tight bg-gradient-to-r from-blue-950 to-pink-500 text-transparent bg-clip-text">My Expertise</h2>
@@ -15,7 +60,10 @@ export function Services() {
           {services.map((service, index) => (
             <Card 
               key={index}
-              className="group text-center p-6 bg-white/30 backdrop-blur-xl border-none shadow-strong-outset-heavy hover:-translate-y-2 hover:shadow-glow-primary-edge transition-all duration-300"
+              className={cn(
+                "group text-center p-6 bg-white/30 backdrop-blur-xl border-none shadow-strong-outset-heavy hover:-translate-y-2 transition-all duration-500",
+                index === glowingIndex ? "shadow-glow-primary-edge" : "hover:shadow-glow-primary-edge"
+              )}
             >
               <CardHeader className="items-center">
                 <div className="h-20 w-20 rounded-full flex items-center justify-center bg-gradient-to-br from-pink-100 to-white shadow-strong-inset-heavy">
