@@ -87,6 +87,11 @@ export const caseStudies = [
 
 export const graphicDesigns = [
   {
+    title: 'Afro-Centric Birthday Celebration',
+    description: 'A vibrant birthday flyer for an African client, blending modern typography and traditional motifs. Crafted with the Adobe Creative Suite to radiate joy and cultural pride.',
+    image: findImage('graphic-design-birthday-flyer'),
+  },
+  {
     title: 'Vibrant Music Fest Poster',
     description: 'Created with Adobe Photoshop & Illustrator to capture the energetic and lively atmosphere of a summer music festival.',
     image: findImage('graphic-design-1'),
