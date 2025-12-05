@@ -37,6 +37,18 @@
       "imageHint": "flyer birthday"
     },
     {
+      "id": "graphic-design-worship-flyer",
+      "description": "Worship Experience Event Flyer",
+      "imageUrl": "https://res.cloudinary.com/dgllf39gx/image/upload/v1764940009/ChatGPT_Image_Nov_30_2025_09_46_53_AM_vxttdz.png",
+      "imageHint": "worship flyer"
+    },
+    {
+      "id": "graphic-design-encounter-flyer",
+      "description": "The Encounter Church Event Flyer",
+      "imageUrl": "https://res.cloudinary.com/dgllf39gx/image/upload/v1764940010/Untitled-3_ytnxho.jpg",
+      "imageHint": "church event"
+    },
+    {
       "id": "graphic-design-1",
       "description": "Graphic design flyer",
       "imageUrl": "https://images.unsplash.com/photo-1630734242335-1555e4a438a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxmbHllciUyMGRlc2lnbnxlbnwwfHx8fDE3NjQ1NzQ3MTh8MA&ixlib=rb-4.1.0&q=80&w=1080",

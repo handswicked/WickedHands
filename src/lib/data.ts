@@ -92,6 +92,16 @@ export const graphicDesigns = [
     image: findImage('graphic-design-birthday-flyer'),
   },
   {
+    title: 'Spiritual Worship Experience',
+    description: 'An evocative flyer designed in Adobe Suite for a worship event. The design uses ethereal lighting and powerful imagery to create a sense of divine connection and spiritual upliftment.',
+    image: findImage('graphic-design-worship-flyer'),
+  },
+  {
+    title: 'The Encounter Event Promo',
+    description: 'A dynamic and compelling promotional design for "The Encounter" event, created using a blend of Photoshop and Illustrator. It captures a modern, energetic vibe to attract a youthful audience.',
+    image: findImage('graphic-design-encounter-flyer'),
+  },
+  {
     title: 'Vibrant Music Fest Poster',
     description: 'Created with Adobe Photoshop & Illustrator to capture the energetic and lively atmosphere of a summer music festival.',
     image: findImage('graphic-design-1'),
