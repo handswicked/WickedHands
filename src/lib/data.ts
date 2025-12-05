@@ -92,13 +92,13 @@ export const graphicDesigns = [
     image: findImage('graphic-design-birthday-flyer'),
   },
   {
-    title: 'Spiritual Worship Experience',
-    description: 'An evocative flyer designed in Adobe Suite for a worship event. The design uses ethereal lighting and powerful imagery to create a sense of divine connection and spiritual upliftment.',
+    title: 'ONUNK Campus Delivery Recruitment',
+    description: 'Launch flyer for ONUNK\'s campus ambassador program at FUOYE, Nigeria. This design targets ambitious students for delivery service roles, blending professional branding with campus energy to attract top talent in the African market.',
     image: findImage('graphic-design-worship-flyer'),
   },
   {
-    title: 'The Encounter Event Promo',
-    description: 'A dynamic and compelling promotional design for "The Encounter" event, created using a blend of Photoshop and Illustrator. It captures a modern, energetic vibe to attract a youthful audience.',
+    title: 'Luxury Real Estate Promo',
+    description: 'An aspirational flyer for a Nigerian real estate firm, advertising promo pricing for their exclusive properties. The design evokes luxury and opportunity, tailored to capture the vibrant African market using a sophisticated visual language.',
     image: findImage('graphic-design-encounter-flyer'),
   },
   {
